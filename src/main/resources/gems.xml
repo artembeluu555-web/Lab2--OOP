@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Gem>
+    <Gem id="G001">
+        <Name>Діамант Надія</Name>
+        <Preciousness>precious</Preciousness>
+        <Origin>Індія</Origin>
+        <VisualParameters>
+            <Color>білий</Color>
+            <Transparency>99</Transparency>
+            <Facets>12</Facets>
+        </VisualParameters>
+        <Value>45.52</Value>
+    </Gem>
+    <Gem id="G002">
+        <Name>Рубін Могок</Name>
+        <Preciousness>precious</Preciousness>
+        <Origin>М'янма</Origin>
+        <VisualParameters>
+            <Color>червоний</Color>
+            <Transparency>88</Transparency>
+            <Facets>10</Facets>
+        </VisualParameters>
+        <Value>12.75</Value>
+    </Gem>
+    <Gem id="G003">
+        <Name>Смарагд Мусо</Name>
+        <Preciousness>precious</Preciousness>
+        <Origin>Колумбія</Origin>
+        <VisualParameters>
+            <Color>зелений</Color>
+            <Transparency>82</Transparency>
+            <Facets>8</Facets>
+        </VisualParameters>
+        <Value>8.40</Value>
+    </Gem>
+    <Gem id="G004">
+        <Name>Сапфір Цейлон</Name>
+        <Preciousness>precious</Preciousness>
+        <Origin>Шрі-Ланка</Origin>
+        <VisualParameters>
+            <Color>синій</Color>
+            <Transparency>91</Transparency>
+            <Facets>15</Facets>
+        </VisualParameters>
+        <Value>14.20</Value>
+    </Gem>
+    <Gem id="G005">
+        <Name>Аметист Урал</Name>
+        <Preciousness>semi-precious</Preciousness>
+        <Origin>Урал</Origin>
+        <VisualParameters>
+            <Color>фіолетовий</Color>
+            <Transparency>76</Transparency>
+            <Facets>6</Facets>
+        </VisualParameters>
+        <Value>3.25</Value>
+    </Gem>
+    <Gem id="G006">
+        <Name>Цитрин Мінас-Жерайс</Name>
+        <Preciousness>semi-precious</Preciousness>
+        <Origin>Бразилія</Origin>
+        <VisualParameters>
+            <Color>жовтий</Color>
+            <Transparency>68</Transparency>
+            <Facets>4</Facets>
+        </VisualParameters>
+        <Value>5.10</Value>
+    </Gem>
+</Gem>
